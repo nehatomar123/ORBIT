@@ -1,6 +1,6 @@
 # ORBIT - AI Agent WebSocket Server
 
-ORBIT is a FastAPI-based WebSocket server that integrates with a React frontend to provide real-time AI agent interactions. The project includes Gmail and Google Tasks integration through MCP (Model Context Protocol) servers.
+ORBIT is a FastAPI-based WebSocket server that integrates with a React frontend to provide real-time AI agent interactions. The project includes Gmail, whatsapp, Notion and Google Tasks integration through MCP (Model Context Protocol) servers.
 
 <img width="1141" height="572" alt="Screenshot 2025-11-26 233857" src="https://github.com/user-attachments/assets/a045e070-7bb9-4240-a99b-81f792ea281e" />
 
